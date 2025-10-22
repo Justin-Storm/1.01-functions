@@ -40,9 +40,10 @@ button {
   border-radius: 10px;
   padding: 10px;
   border: none;
-  font-weight: bold;
+  font-weight: bold !important;
   position: relative;
   overflow: hidden;
+  border: none !important;
 
   span {
     position: relative;
@@ -87,4 +88,24 @@ button {
 
 #btnDouble {
   background-color: purple;
+}
+
+#btnGreet {
+  background-color: blue;
+}
+
+#btnAvg {
+  background-color: orange;
+}
+
+#btnTime {
+  background-color: yellowgreen;
+}
+
+#btnRandom {
+  background-color: #78350f;
+}
+
+#btnClear {
+  background-color: hotpink;
 }
